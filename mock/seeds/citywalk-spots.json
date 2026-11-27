@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cw-001", "item_type": "museum", "country_code": "CN", "city_code": "110000", "city_name": "北京",
+    "name": "中轴线城市漫步驿站", "landmark": "故宫全景鸟瞰", "address": "北京市东城区景山前街 4 号旁",
+    "business_time": "09:00-17:00", "wxphone": "138****0001", "coord": "39.9163,116.3972",
+    "slug": "beijing-citywalk-guide", "verified": true, "approval_status": "approved", "status": "active",
+    "updated_at": "2026-06-01T09:00:00.000Z"
+  },
+  {
+    "id": "cw-002", "item_type": "bookstore", "country_code": "CN", "city_code": "500000", "city_name": "重庆",
+    "name": "洪崖洞山城书屋", "landmark": "洪崖洞夜景", "address": "重庆市渝中区嘉滨路 88 号",
+    "business_time": "10:00-23:00", "wxphone": "138****0002", "coord": "29.5630,106.5775",
+    "slug": "chongqing-citywalk-guide", "verified": true, "approval_status": "approved", "status": "active",
+    "updated_at": "2026-06-02T09:00:00.000Z"
+  },
+  {
+    "id": "cw-003", "item_type": "studystudio", "country_code": "CN", "city_code": "510100", "city_name": "成都",
+    "name": "静隅自习室-春熙路店", "landmark": "成都大熊猫", "address": "成都市锦江区春熙路南段 12 号 3 楼",
+    "business_time": "09:00-22:00", "wxphone": "138****0003", "coord": "30.6571,104.0817",
+    "slug": "chengdu-citywalk-guide", "verified": true, "approval_status": "approved", "status": "active",
+    "updated_at": "2026-06-03T09:00:00.000Z"
+  },
+  {
+    "id": "cw-004", "item_type": "starshop", "country_code": "AE", "city_code": "010101", "city_name": "迪拜",
+    "name": "Dubai Marina 星店", "landmark": "迪拜天际线与哈利法塔", "address": "Marina Walk, Dubai Marina, Dubai",
+    "business_time": "10:00-24:00", "wxphone": "+971-50-***-4567", "coord": "25.0805,55.1403",
+    "slug": "dubai-citywalk-guide", "verified": true, "approval_status": "approved", "status": "active",
+    "updated_at": "2026-06-04T09:00:00.000Z"
+  },
+  {
+    "id": "cw-005", "item_type": "museum", "country_code": "AE", "city_code": "010201", "city_name": "阿布扎比",
+    "name": "卢浮宫阿布扎比导览点", "landmark": "阿布扎比天际线夜景", "address": "Saadiyat Cultural District, Abu Dhabi",
+    "business_time": "10:00-20:00", "wxphone": "+971-50-***-5678", "coord": "24.5336,54.3983",
+    "slug": "abudhabi-citywalk-guide", "verified": true, "approval_status": "approved", "status": "active",
+    "updated_at": "2026-06-05T09:00:00.000Z"
+  },
+  {
+    "id": "cw-006", "item_type": "studystudio", "country_code": "AE", "city_code": "010301", "city_name": "阿治曼",
+    "name": "阿治曼海滨自习室", "landmark": "阿治曼博物馆入口", "address": "Corniche Road, Ajman",
+    "business_time": "08:00-22:00", "wxphone": "+971-50-***-6789", "coord": "25.4052,55.5136",
+    "slug": "ajman-citywalk-guide", "verified": false, "approval_status": "pending", "status": "disabled",
+    "updated_at": "2026-06-06T09:00:00.000Z"
+  },
+  {
+    "id": "cw-007", "item_type": "bookstore", "country_code": "TH", "city_code": "100101", "city_name": "曼谷",
+    "name": "湄南河畔旧书铺", "landmark": "曼谷大皇宫全景", "address": "Maharaj Road, Phra Nakhon, Bangkok",
+    "business_time": "10:00-21:00", "wxphone": "+66-81-***-5678", "coord": "13.7500,100.4913",
+    "slug": "bangkok-citywalk-guide", "verified": true, "approval_status": "approved", "status": "active",
+    "updated_at": "2026-06-07T09:00:00.000Z"
+  },
+  {
+    "id": "cw-008", "item_type": "starshop", "country_code": "LK", "city_code": "010101", "city_name": "科伦坡",
+    "name": "Galle Face 海岸星店", "landmark": "科伦坡天际线海岸", "address": "Galle Face Green, Colombo 03",
+    "business_time": "11:00-22:00", "wxphone": "+94-77-***-4567", "coord": "6.9271,79.8431",
+    "slug": "colombo-citywalk-guide", "verified": false, "approval_status": "pending", "status": "disabled",
+    "updated_at": "2026-06-08T09:00:00.000Z"
+  },
+  {
+    "id": "cw-009", "item_type": "museum", "country_code": "CA", "city_code": "010101", "city_name": "多伦多",
+    "name": "CN 塔城市漫步起点", "landmark": "多伦多 CN 塔与天际线", "address": "290 Bremner Blvd, Toronto, ON",
+    "business_time": "09:00-21:00", "wxphone": "+1-416-555-0134", "coord": "43.6426,-79.3871",
+    "slug": "toronto-citywalk-guide", "verified": true, "approval_status": "approved", "status": "active",
+    "updated_at": "2026-06-09T09:00:00.000Z"
+  },
+  {
+    "id": "cw-010", "item_type": "studystudio", "country_code": "US", "city_code": "360101", "city_name": "纽约",
+    "name": "Brooklyn Bridge 自习角", "landmark": "纽约曼哈顿天际线与布鲁克林大桥", "address": "Water St, Brooklyn, NY 11201",
+    "business_time": "08:00-20:00", "wxphone": "+1-212-555-0123", "coord": "40.7061,-73.9969",
+    "slug": "newyork-citywalk-guide", "verified": true, "approval_status": "rejected", "status": "disabled",
+    "updated_at": "2026-06-10T09:00:00.000Z"
+  }
+]

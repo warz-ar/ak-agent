@@ -1,0 +1,83 @@
+[
+  {
+    "id": "sc-001",
+    "action_title": "青少年机器人编程暑期创客集训营",
+    "action_corp": "星火创客教育", "corp_phone": "400-800-1001",
+    "action_addr": "高新创客中心；市民中心校区",
+    "action_duration_time": "2026-07-05 ～ 2026-07-12",
+    "action_count_type": 3, "action_total_members": 100, "action_allow_old_join": true, "action_state": true,
+    "action_areas": ["高新校区", "市民中心校区"], "action_classes": ["BAB班级", "机器人创客班"],
+    "action_rules": [{ "count": 1, "price": 2400 }, { "count": 3, "price": 1980 }],
+    "participant_count": 17, "new_member_count": 9,
+    "groups": [
+      { "id": "g-001", "leader_name": "王小明", "phone_tail": "1001", "joined_count": 3, "max_count": 3 },
+      { "id": "g-002", "leader_name": "李思雨", "phone_tail": "8821", "joined_count": 2, "max_count": 3 },
+      { "id": "g-003", "leader_name": "陈浩", "phone_tail": "1205", "joined_count": 1, "max_count": 3 }
+    ],
+    "updated_at": "2026-05-20T09:00:00.000Z"
+  },
+  {
+    "id": "sc-002", "action_title": "迪拜 AI 创客与沙漠星空夏令营",
+    "action_corp": "远行研学社", "corp_phone": "+971-50-***-0002",
+    "action_addr": "Dubai Silicon Oasis 创客中心", "action_duration_time": "2026-07-10 ～ 2026-07-20",
+    "action_count_type": 4, "action_total_members": 60, "action_allow_old_join": true, "action_state": true,
+    "action_areas": ["Silicon Oasis 营地", "Marina 营地"], "action_classes": ["AI 入门班", "无人机班"],
+    "action_rules": [{ "count": 1, "price": 5800 }, { "count": 4, "price": 4800 }],
+    "participant_count": 24, "new_member_count": 15,
+    "groups": [
+      { "id": "g-004", "leader_name": "Aisha", "phone_tail": "0002", "joined_count": 4, "max_count": 4 },
+      { "id": "g-005", "leader_name": "张伟", "phone_tail": "6677", "joined_count": 3, "max_count": 4 }
+    ],
+    "updated_at": "2026-05-22T09:00:00.000Z"
+  },
+  {
+    "id": "sc-003", "action_title": "北京中轴线建筑研学夏令营",
+    "action_corp": "远行研学社", "corp_phone": "400-800-2003",
+    "action_addr": "北京市东城区景山前街研学基地", "action_duration_time": "2026-07-15 ～ 2026-07-22",
+    "action_count_type": 5, "action_total_members": 80, "action_allow_old_join": false, "action_state": true,
+    "action_areas": ["东城营地"], "action_classes": ["古建筑班", "城市观察班"],
+    "action_rules": [{ "count": 1, "price": 3600 }, { "count": 5, "price": 2999 }],
+    "participant_count": 31, "new_member_count": 31,
+    "groups": [
+      { "id": "g-006", "leader_name": "刘芳", "phone_tail": "2003", "joined_count": 5, "max_count": 5 },
+      { "id": "g-007", "leader_name": "赵磊", "phone_tail": "9981", "joined_count": 2, "max_count": 5 }
+    ],
+    "updated_at": "2026-05-25T09:00:00.000Z"
+  },
+  {
+    "id": "sc-004", "action_title": "多伦多双语自然探索夏令营",
+    "action_corp": "Horizon Camp", "corp_phone": "+1-416-555-0104",
+    "action_addr": "High Park, Toronto, ON", "action_duration_time": "2026-08-01 ～ 2026-08-14",
+    "action_count_type": 3, "action_total_members": 40, "action_allow_old_join": true, "action_state": true,
+    "action_areas": ["High Park 营地"], "action_classes": ["自然观察班", "双语戏剧班"],
+    "action_rules": [{ "count": 1, "price": 7200 }, { "count": 3, "price": 6300 }],
+    "participant_count": 9, "new_member_count": 4,
+    "groups": [{ "id": "g-008", "leader_name": "Emily", "phone_tail": "0004", "joined_count": 3, "max_count": 3 }],
+    "updated_at": "2026-05-28T09:00:00.000Z"
+  },
+  {
+    "id": "sc-005", "action_title": "曼谷东南亚文化行走夏令营",
+    "action_corp": "远行研学社", "corp_phone": "+66-81-***-0005",
+    "action_addr": "Phra Nakhon, Bangkok", "action_duration_time": "2025-07-05 ～ 2025-07-12",
+    "action_count_type": 4, "action_total_members": 50, "action_allow_old_join": true, "action_state": false,
+    "action_areas": ["老城区营地"], "action_classes": ["文化行走班"],
+    "action_rules": [{ "count": 1, "price": 4200 }, { "count": 4, "price": 3600 }],
+    "participant_count": 46, "new_member_count": 20,
+    "groups": [
+      { "id": "g-009", "leader_name": "Somchai", "phone_tail": "0005", "joined_count": 4, "max_count": 4 },
+      { "id": "g-010", "leader_name": "周婷", "phone_tail": "5560", "joined_count": 4, "max_count": 4 }
+    ],
+    "updated_at": "2025-07-13T09:00:00.000Z"
+  },
+  {
+    "id": "sc-006", "action_title": "科伦坡海洋生态保育夏令营",
+    "action_corp": "Horizon Camp", "corp_phone": "+94-77-***-0006",
+    "action_addr": "Galle Face, Colombo 03", "action_duration_time": "2025-12-20 ～ 2025-12-28",
+    "action_count_type": 3, "action_total_members": 30, "action_allow_old_join": true, "action_state": false,
+    "action_areas": ["海岸营地", "Mount Lavinia 营地"], "action_classes": ["海洋生物班"],
+    "action_rules": [{ "count": 1, "price": 3900 }, { "count": 3, "price": 3300 }],
+    "participant_count": 27, "new_member_count": 11,
+    "groups": [{ "id": "g-011", "leader_name": "Nimal", "phone_tail": "0006", "joined_count": 3, "max_count": 3 }],
+    "updated_at": "2025-12-29T09:00:00.000Z"
+  }
+]
